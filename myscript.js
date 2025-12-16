@@ -28,7 +28,7 @@ function showEnrollStudent(){
 
     // alert("welcome")
 
-    fetch("http://localhost:8080/courses/enrolled")
+    fetch("https://course-registration-system-backend.onrender.com/courses/enrolled")
 
     .then((response) => response.json())
     .then((courses) => {
