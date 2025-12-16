@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register course</title>
+</head>
+<body>
+    <h1  style="color: yellow;">Register course</h1>
+
+    <br><br>
+
+    <form action="http://localhost:8080/courses/register" method="post">
+        
+    <label for="name">Enter your name
+        <input type="text" name="name" required>
+    </label><br><br>
+
+    <label for="email">Enter your emailId
+        <input type="email" name="emailId" required>
+    </label><br><br>
+
+    <label for="course">Select your course</label><br><br>
+        <select name="courseName" id="course" required>
+            <option value="Java">Java</option>
+            <option value="Python">Python</option>
+            <option value="Spring">Spring</option>
+        </select>
+
+        <br><br>
+        <button type="submit">Submit</button>
+    </form>
+    
+        <style>
+            
+            body{
+                background-color: black;
+                text-align: center;
+            }
+
+            form{
+                margin: auto;
+                padding: 20px;
+                width: 400px;
+                background-color: #fff;
+            }
+
+            input,select,button{
+                width: 90%;
+                padding: 10px;
+                margin: 10px;
+            }
+
+           button{
+                background-color: #4CAF50;
+                color: white;
+                font-weight: bold;
+                font-size: medium;
+                cursor: pointer;
+            }
+
+            button:hover{
+                background-color: #104212;
+            }
+
+        </style>
+</body>
+</html>

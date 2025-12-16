@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entrolled Students</title>
+    <script type="text/javascript" src="myscript.js"></script>
+</head>
+<body>
+    <h1>Entrolled Students</h1>
+
+    <table align="center" border="1" style="background-color: black">
+        <tr align="center" style="background-color: lightblue;">
+            <th width="180">Name</th>
+            <th width="200">Email ID</th>
+            <th width="150">Course Name</th>
+        </tr>
+
+        <tbody align="center" id="enrolltable"></tbody>
+
+    </table>
+
+    <style>
+          
+        h1{
+            text-align: center;
+        }
+
+        td{
+            background-color: aliceblue;
+        }
+
+        body{
+            padding: 50px;
+        }
+
+    </style>
+</body>
+</html>
+
+<script type="text/javascript">
+    window.onload = function(){
+        showEnrollStudent();
+    };
+</script>
